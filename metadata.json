@@ -1,0 +1,6 @@
+{
+  "name": "Binoti — Lifestyle & Vlogging Creator Portfolio",
+  "description": "Official creator portfolio and media kit for Binoti, an Indian lifestyle, daily vlogging, and short-form video creator in Hindi and Bengali based in Bhiwadi, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

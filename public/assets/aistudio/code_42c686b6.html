@@ -1,0 +1,795 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hana Sato — Sakura Creator Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sakura-cream': '#FFFDF9',
+        'soft-blush': '#FFF0F5',
+        'cherry-blossom-pink': '#FFB7C5',
+        'accent-rose': '#C2185B',
+        'soft-charcoal': '#3D2C35',
+        'light-primary': '#C2185B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFB7C5',
+        'light-on-primary-container': '#3D2C35',
+        'light-secondary': '#9C3E59',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9DF',
+        'light-on-secondary-container': '#3D2C35',
+        'light-background': '#FFFDF9',
+        'light-on-background': '#3D2C35',
+        'light-surface': '#FFFDF9',
+        'light-surface-container-low': '#FFF0F5',
+        'light-surface-container': '#FFE8EB',
+        'light-surface-container-high': '#FDE2E5',
+        'light-surface-container-highest': '#F7DCE0',
+        'light-on-surface': '#3D2C35',
+        'light-on-surface-variant': '#6D595D',
+        'light-outline': '#8D6F75',
+        'light-outline-variant': '#E1BEC4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'button-spring': '220ms',
+        'petal-transition': '600ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'button-spring': '0ms',
+        'petal-transition': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-spring': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'petal-transition': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    body {
+      background-color: #FFFDF9;
+      color: #3D2C35;
+      overflow-x: hidden;
+    }
+
+    .sakura-landscape-bg {
+      background-image: linear-gradient(180deg, rgba(255, 253, 249, 0.34) 0%, rgba(255, 240, 245, 0.44) 100%), url('images/image_5.png');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .sakura-glass {
+      background: linear-gradient(135deg, rgba(255, 253, 249, 0.58) 0%, rgba(255, 240, 245, 0.42) 100%);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.78),
+        0 12px 32px -8px rgba(194, 24, 91, 0.14),
+        0 4px 16px -4px rgba(255, 183, 197, 0.32);
+    }
+
+    .sakura-card-glow {
+      transition: transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 220ms ease;
+    }
+
+    .sakura-card-glow:hover {
+      box-shadow: 0 18px 36px -10px rgba(194, 24, 91, 0.18), 0 0 0 2px rgba(255, 183, 197, 0.55);
+    }
+
+    .sakura-btn-blossom {
+      transition: transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform-origin: center;
+    }
+
+    button:hover .sakura-btn-blossom,
+    a:hover .sakura-btn-blossom {
+      transform: rotate(36deg) scale(1.12);
+    }
+
+    @keyframes wreath-sway {
+      0%, 100% { transform: rotate(-2deg) scale(1); }
+      50% { transform: rotate(2deg) scale(1.01); }
+    }
+
+    .wreath-sway {
+      animation: wreath-sway 6s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes bloom-wave {
+      0% { opacity: 0; transform: scale(0.82); }
+      40% { opacity: 1; transform: scale(1.04); }
+      100% { opacity: 0; transform: scale(1.18); }
+    }
+
+    .bloom-wave-active {
+      animation: bloom-wave 580ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    dialog::backdrop {
+      background: rgba(61, 44, 53, 0.42);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wreath-sway { animation: none !important; }
+      .sakura-card-glow, .sakura-btn-blossom, button, a { transition: none !important; }
+      .bloom-wave-active { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-[884px] font-body text-light-on-surface antialiased selection:bg-light-primary-container selection:text-light-on-primary-container" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Fixed Atmospheric Sakura Tree Landscape Background -->
+  <div aria-hidden="true" class="sakura-landscape-bg fixed inset-0 z-0 pointer-events-none"></div>
+
+  <!-- Full-screen Sensor & Ambient Petal Canvas (<= 45 particles) -->
+  <canvas id="sakura-canvas" aria-hidden="true" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+
+  <!-- Whimsical Sakura Wave Overlay Transition -->
+  <div id="sakura-wave-overlay" aria-hidden="true" class="fixed inset-0 z-50 pointer-events-none hidden items-center justify-center">
+    <div class="w-72 h-72 rounded-full bg-light-primary-container/55 blur-2xl"></div>
+  </div>
+
+  <div class="relative z-10 min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Shared Floating Glass Navigation Bar -->
+    <header class="sticky top-3 z-30 px-page-margin pt-3">
+      <nav aria-label="Primary navigation" class="sakura-glass max-w-5xl mx-auto rounded-full border border-light-outline-variant px-gutter-md py-2.5 flex items-center justify-between gap-gutter-sm">
+        <a href="../sakura-creator-home/SakuraCreatorHome.html" data-petal-link="../sakura-creator-home/SakuraCreatorHome.html" class="inline-flex items-center gap-gutter-sm text-light-on-surface hover:scale-105 active:scale-95 transition-transform duration-button-spring ease-button-spring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-full pr-2">
+          <span class="w-9 h-9 rounded-full bg-light-secondary-container flex items-center justify-center border border-light-outline-variant">
+            <svg class="w-5 h-5 sakura-btn-blossom" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="6.5" r="3.5" fill="#FFB7C5" stroke="#C2185B" stroke-width="1"></circle>
+              <circle cx="17.2" cy="10.3" r="3.5" fill="#FFB7C5" stroke="#C2185B" stroke-width="1"></circle>
+              <circle cx="15.2" cy="16.3" r="3.5" fill="#FFD9DF" stroke="#C2185B" stroke-width="1"></circle>
+              <circle cx="8.8" cy="16.3" r="3.5" fill="#FFB7C5" stroke="#C2185B" stroke-width="1"></circle>
+              <circle cx="6.8" cy="10.3" r="3.5" fill="#FFD9DF" stroke="#C2185B" stroke-width="1"></circle>
+              <circle cx="12" cy="12" r="2" fill="#C2185B"></circle>
+            </svg>
+          </span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Hana Sato</span>
+        </a>
+
+        <!-- Desktop & Tablet Links -->
+        <ul class="hidden md:flex items-center gap-gutter-sm">
+          <li><a href="../sakura-creator-home/SakuraCreatorHome.html" data-petal-link="../sakura-creator-home/SakuraCreatorHome.html" aria-current="page" data-design-text-token="label-md" class="font-label text-label-md bg-light-primary text-light-on-primary px-gutter-md py-1.5 rounded-full">Home</a></li>
+          <li><a href="../sakura-vlogs-reels/SakuraVlogsReels.html" data-petal-link="../sakura-vlogs-reels/SakuraVlogsReels.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary px-gutter-md py-1.5 rounded-full transition-colors">Vlogs &amp; Reels</a></li>
+          <li><a href="../sakura-about/SakuraAbout.html" data-petal-link="../sakura-about/SakuraAbout.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary px-gutter-md py-1.5 rounded-full transition-colors">About</a></li>
+          <li><a href="../sakura-connect/SakuraConnect.html" data-petal-link="../sakura-connect/SakuraConnect.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:text-light-primary px-gutter-md py-1.5 rounded-full transition-colors">Connect</a></li>
+        </ul>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-blossom-menu" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-secondary-container hover:scale-105 active:scale-95 transition-transform duration-button-spring ease-button-spring">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </nav>
+
+      <!-- Mobile Slide-Down Blossom Menu -->
+      <div id="mobile-blossom-menu" class="hidden md:hidden max-w-5xl mx-auto mt-2 sakura-glass rounded-xl border border-light-outline-variant p-gutter-md">
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="../sakura-creator-home/SakuraCreatorHome.html" data-petal-link="../sakura-creator-home/SakuraCreatorHome.html" aria-current="page" data-design-text-token="label-lg" class="block px-gutter-md py-2.5 rounded-full font-label text-label-lg bg-light-primary text-light-on-primary">Home</a></li>
+          <li><a href="../sakura-vlogs-reels/SakuraVlogsReels.html" data-petal-link="../sakura-vlogs-reels/SakuraVlogsReels.html" data-design-text-token="label-lg" class="block px-gutter-md py-2.5 rounded-full font-label text-label-lg text-light-on-surface hover:bg-light-secondary-container">Vlogs &amp; Reels</a></li>
+          <li><a href="../sakura-about/SakuraAbout.html" data-petal-link="../sakura-about/SakuraAbout.html" data-design-text-token="label-lg" class="block px-gutter-md py-2.5 rounded-full font-label text-label-lg text-light-on-surface hover:bg-light-secondary-container">About</a></li>
+          <li><a href="../sakura-connect/SakuraConnect.html" data-petal-link="../sakura-connect/SakuraConnect.html" data-design-text-token="label-lg" class="block px-gutter-md py-2.5 rounded-full font-label text-label-lg text-light-on-surface hover:bg-light-secondary-container">Connect</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 w-full max-w-5xl mx-auto px-page-margin pt-gutter-xl pb-section flex flex-col gap-section">
+
+      <!-- Editorial Hero Card -->
+      <section class="sakura-glass rounded-xl border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col items-center text-center gap-gutter-lg">
+        <!-- Circular Creator Portrait with Swaying Cherry Blossom Wreath -->
+        <div class="relative w-40 h-40 md:w-48 md:h-48 flex items-center justify-center">
+          <svg aria-hidden="true" class="wreath-sway absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 220 220" fill="none">
+            <circle cx="110" cy="110" r="98" stroke="#C2185B" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="8 6"></circle>
+            <g transform="translate(40,42)">
+              <circle cx="0" cy="-6" r="5" fill="#FFB7C5"></circle>
+              <circle cx="6" cy="-2" r="5" fill="#FFD9DF"></circle>
+              <circle cx="4" cy="5" r="5" fill="#FFB7C5"></circle>
+              <circle cx="-4" cy="5" r="5" fill="#FFD9DF"></circle>
+              <circle cx="-6" cy="-2" r="5" fill="#FFB7C5"></circle>
+              <circle cx="0" cy="0" r="2.5" fill="#C2185B"></circle>
+            </g>
+            <g transform="translate(182,58) scale(0.9)">
+              <circle cx="0" cy="-6" r="5" fill="#FFD9DF"></circle>
+              <circle cx="6" cy="-2" r="5" fill="#FFB7C5"></circle>
+              <circle cx="4" cy="5" r="5" fill="#FFD9DF"></circle>
+              <circle cx="-4" cy="5" r="5" fill="#FFB7C5"></circle>
+              <circle cx="-6" cy="-2" r="5" fill="#FFB7C5"></circle>
+              <circle cx="0" cy="0" r="2.5" fill="#C2185B"></circle>
+            </g>
+            <g transform="translate(168,180) scale(1.05)">
+              <circle cx="0" cy="-6" r="5" fill="#FFB7C5"></circle>
+              <circle cx="6" cy="-2" r="5" fill="#FFB7C5"></circle>
+              <circle cx="4" cy="5" r="5" fill="#FFD9DF"></circle>
+              <circle cx="-4" cy="5" r="5" fill="#FFB7C5"></circle>
+              <circle cx="-6" cy="-2" r="5" fill="#FFD9DF"></circle>
+              <circle cx="0" cy="0" r="2.5" fill="#C2185B"></circle>
+            </g>
+          </svg>
+          <img src="images/image_1.png" alt="Hana Sato smiling softly among cherry blossoms" class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-light-surface shadow-lg">
+        </div>
+
+        <div class="flex flex-col items-center gap-gutter-sm max-w-xl">
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Hana Sato
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Lifestyle storyteller &amp; visual creator sharing slow mornings, sakura-season walks, and culinary diaries across Instagram and Facebook.
+          </p>
+        </div>
+
+        <!-- Community Reach Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">favorite</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">148K+ Instagram Family</span>
+          </span>
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">92K+ Facebook Community</span>
+          </span>
+        </div>
+
+        <!-- Primary CTA Buttons Side-by-Side -->
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md w-full">
+          <button type="button" data-petal-action="social" data-social-platform="Instagram" data-social-handle="@hanasato.creates" data-social-url="https://instagram.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary shadow-md hover:scale-105 active:scale-95 transition-transform duration-button-spring ease-button-spring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <svg class="w-4 h-4 sakura-btn-blossom" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="6.5" r="3.2"></circle>
+              <circle cx="17.2" cy="10.3" r="3.2"></circle>
+              <circle cx="15.2" cy="16.3" r="3.2"></circle>
+              <circle cx="8.8" cy="16.3" r="3.2"></circle>
+              <circle cx="6.8" cy="10.3" r="3.2"></circle>
+            </svg>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Follow on Instagram</span>
+          </button>
+
+          <button type="button" data-petal-action="social" data-social-platform="Facebook" data-social-handle="Hana Sato Vlogs" data-social-url="https://facebook.com" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant shadow-sm hover:bg-light-secondary-container hover:scale-105 active:scale-95 transition-transform duration-button-spring ease-button-spring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <svg class="w-4 h-4 text-light-primary sakura-btn-blossom" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="6.5" r="3.2"></circle>
+              <circle cx="17.2" cy="10.3" r="3.2"></circle>
+              <circle cx="15.2" cy="16.3" r="3.2"></circle>
+              <circle cx="8.8" cy="16.3" r="3.2"></circle>
+              <circle cx="6.8" cy="10.3" r="3.2"></circle>
+            </svg>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Watch on Facebook</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Curated Featured Preview (Links to Vlogs & Reels Page) -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="sakura-glass rounded-xl border border-light-outline-variant p-gutter-md md:px-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Featured Stories
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Recent highlights from Instagram Reels and Facebook Vlogs.
+            </p>
+          </div>
+          <a href="../sakura-vlogs-reels/SakuraVlogsReels.html" data-petal-link="../sakura-vlogs-reels/SakuraVlogsReels.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary shadow-sm hover:scale-105 active:scale-95 transition-transform duration-button-spring ease-button-spring self-start sm:self-auto shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">View All Vlogs &amp; Reels</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article role="button" tabindex="0" data-video-title="Spring Sakura Picnic in Yoyogi Park" data-video-platform="Facebook Vlog · 6:24" data-video-views="64.2K views" data-video-image="../../images/vlog_sakura_picnic.jpg" data-video-summary="Packing homemade strawberry sandos, iced ceremonial matcha, and a vintage camera for a golden-hour picnic under full-bloom cherry blossoms." data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="content-card sakura-glass sakura-card-glow rounded-xl border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md cursor-pointer">
+            <div class="relative w-full aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container group">
+              <img src="images/image_2.png" alt="Spring sakura picnic blanket with matcha and pastries" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="absolute inset-0 bg-light-on-surface/10 flex items-center justify-center">
+                <span class="w-12 h-12 rounded-full bg-light-surface/90 text-light-primary flex items-center justify-center shadow-md">
+                  <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </span>
+              </div>
+              <span data-design-text-token="label-sm" class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-light-surface/90 text-light-on-surface font-label text-label-sm tabular-nums">6:24</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-1">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Spring Sakura Picnic in Yoyogi Park</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">Facebook Vlog · 64.2K views</p>
+            </header>
+          </article>
+
+          <article role="button" tabindex="0" data-video-title="Iced Strawberry Matcha Latte Recipe" data-video-platform="Instagram Reel · 0:42" data-video-views="118K views" data-video-image="../../images/reel_strawberry_matcha.jpg" data-video-summary="My 3-minute morning ritual: fresh crushed strawberries, oat milk, and whisked Uji matcha in a ribbed glass." data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="content-card sakura-glass sakura-card-glow rounded-xl border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md cursor-pointer">
+            <div class="relative w-full aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container group">
+              <img src="images/image_3.png" alt="Iced strawberry matcha latte beside cherry blossom petals" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="absolute inset-0 bg-light-on-surface/10 flex items-center justify-center">
+                <span class="w-12 h-12 rounded-full bg-light-surface/90 text-light-primary flex items-center justify-center shadow-md">
+                  <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </span>
+              </div>
+              <span data-design-text-token="label-sm" class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-light-surface/90 text-light-on-surface font-label text-label-sm tabular-nums">0:42</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-1">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Iced Strawberry Matcha Latte</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">Instagram Reel · 118K views</p>
+            </header>
+          </article>
+
+          <article role="button" tabindex="0" data-video-title="Quiet Morning Walk Under the Blossoms" data-video-platform="Facebook Vlog · 8:15" data-video-views="51.8K views" data-video-image="../../images/vlog_kyoto_walk.jpg" data-video-summary="An unhurried 7 AM stroll through sunlit neighborhood alleys before the city wakes up, with soft ambient audio." data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="content-card sakura-glass sakura-card-glow rounded-xl border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md cursor-pointer">
+            <div class="relative w-full aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container group">
+              <img src="images/image_4.png" alt="Sunlit street lined with blooming cherry blossom trees" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="absolute inset-0 bg-light-on-surface/10 flex items-center justify-center">
+                <span class="w-12 h-12 rounded-full bg-light-surface/90 text-light-primary flex items-center justify-center shadow-md">
+                  <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </span>
+              </div>
+              <span data-design-text-token="label-sm" class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-light-surface/90 text-light-on-surface font-label text-label-sm tabular-nums">8:15</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-1">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Morning Walk Under the Blossoms</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">Facebook Vlog · 51.8K views</p>
+            </header>
+          </article>
+        </div>
+      </section>
+
+      <!-- Explore More Directory Row -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <a href="../sakura-about/SakuraAbout.html" data-petal-link="../sakura-about/SakuraAbout.html" class="sakura-glass sakura-card-glow rounded-xl border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">About &amp; Media Kit</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Story, audience reach, and content pillars</p>
+          </div>
+          <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <a href="../sakura-connect/SakuraConnect.html" data-petal-link="../sakura-connect/SakuraConnect.html" class="sakura-glass sakura-card-glow rounded-xl border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Connect &amp; Collaborate</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Brand partnerships, PR, and direct inquiries</p>
+          </div>
+          <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Shared Compact Editorial Footer -->
+    <footer class="w-full max-w-5xl mx-auto px-page-margin pb-gutter-xl">
+      <div class="sakura-glass rounded-full border border-light-outline-variant px-gutter-lg py-3 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          Hana Sato · Lifestyle &amp; Visual Storytelling
+        </p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          hello@hanasato.studio
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Corner Blossom Particle Pause/Resume Toggle -->
+  <button id="petal-toggle-btn" type="button" aria-pressed="false" aria-label="Pause falling cherry blossom petals" title="Pause or resume sakura petals" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="fixed bottom-4 right-4 z-30 inline-flex items-center gap-1.5 px-3 py-2 rounded-full sakura-glass border border-light-outline-variant text-light-on-surface hover:scale-105 active:scale-95 transition-transform duration-button-spring ease-button-spring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+    <svg class="w-4 h-4 text-light-primary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <circle cx="12" cy="6.5" r="3.2"></circle>
+      <circle cx="17.2" cy="10.3" r="3.2"></circle>
+      <circle cx="15.2" cy="16.3" r="3.2"></circle>
+      <circle cx="8.8" cy="16.3" r="3.2"></circle>
+      <circle cx="6.8" cy="10.3" r="3.2"></circle>
+    </svg>
+    <span id="petal-toggle-label" data-design-text-token="label-sm" class="font-label text-label-sm">Petals On</span>
+  </button>
+
+  <!-- Preview Modal -->
+  <dialog id="sakura-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="sakura-modal-title" aria-describedby="sakura-modal-meta sakura-modal-body" class="rounded-xl bg-light-surface/95 backdrop-blur-md border border-light-outline-variant p-gutter-lg shadow-2xl max-w-lg w-[calc(100%-32px)] text-light-on-surface m-auto">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div class="flex flex-col gap-1">
+        <h2 id="sakura-modal-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Title</h2>
+        <p id="sakura-modal-meta" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Meta</p>
+      </div>
+      <button id="sakura-modal-close" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-secondary-container shrink-0">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="sakura-modal-media-wrap" class="mb-gutter-md rounded-md overflow-hidden bg-light-surface-container hidden">
+      <img id="sakura-modal-img" src alt class="w-full aspect-[4/3] object-cover">
+    </div>
+    <div id="sakura-modal-body" class="mb-gutter-lg">
+      <p id="sakura-modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">Description</p>
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button id="sakura-modal-cancel" type="button" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-secondary-container">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Close</span>
+      </button>
+      <a id="sakura-modal-cta" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary hover:scale-105 active:scale-95 transition-transform duration-button-spring ease-button-spring">
+        <span id="sakura-modal-cta-label" data-design-text-token="label-lg" class="font-label text-label-lg">Open Link</span>
+      </a>
+    </footer>
+  </dialog>
+
+  <script>
+    (function () {
+      const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let prefersReducedMotion = reducedMotionQuery.matches;
+      if (reducedMotionQuery.addEventListener) {
+        reducedMotionQuery.addEventListener('change', (e) => { prefersReducedMotion = e.matches; });
+      }
+
+      const canvas = document.getElementById('sakura-canvas');
+      const ctx = canvas.getContext('2d');
+      const MAX_PARTICLES = 45;
+      let particles = [];
+      let ripples = [];
+      let trailPoints = [];
+      let particlesPaused = prefersReducedMotion;
+
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = window.innerWidth * dpr;
+        canvas.height = window.innerHeight * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      function addParticle(p) {
+        if (particles.length >= MAX_PARTICLES) particles.shift();
+        particles.push(p);
+      }
+
+      function addTrailPoint(x, y) {
+        trailPoints.push({ x, y, life: 1 });
+        if (trailPoints.length > 14) trailPoints.shift();
+      }
+
+      function spawnAmbientPetal() {
+        addParticle({
+          kind: 'ambient',
+          x: Math.random() * window.innerWidth,
+          y: -16,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: 0.7 + Math.random() * 0.9,
+          size: 5 + Math.random() * 5,
+          rotation: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.03,
+          alpha: 0.55 + Math.random() * 0.3,
+          life: 1,
+          decay: 0,
+          color: Math.random() > 0.35 ? '#FFB7C5' : '#FFD9DF'
+        });
+      }
+
+      function spawnTrailPetal(x, y, count) {
+        for (let i = 0; i < count; i++) {
+          addParticle({
+            kind: 'trail',
+            x: x + (Math.random() - 0.5) * 16,
+            y: y + (Math.random() - 0.5) * 16,
+            vx: (Math.random() - 0.5) * 1.4,
+            vy: 0.9 + Math.random() * 1.2,
+            size: 5 + Math.random() * 3.5,
+            rotation: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.1,
+            alpha: 0.95,
+            life: 1,
+            decay: 0.02,
+            color: Math.random() > 0.35 ? '#FFB7C5' : '#F48FB1'
+          });
+        }
+      }
+
+      function spawnBurst(x, y) {
+        const count = 10;
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.3;
+          const speed = 2.4 + Math.random() * 2.6;
+          addParticle({
+            kind: i % 3 === 0 ? 'sparkle' : 'burst',
+            x, y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 0.6,
+            size: i % 3 === 0 ? 3.5 : 5.5 + Math.random() * 3,
+            rotation: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.14,
+            alpha: 1,
+            life: 1,
+            decay: 0.026,
+            color: i % 3 === 0 ? '#C2185B' : '#FFB7C5'
+          });
+        }
+      }
+
+      function spawnRipple(x, y) {
+        if (ripples.length > 8) ripples.shift();
+        ripples.push({ x, y, radius: 6, alpha: 0.72, color: '194, 24, 91', speed: 2.2 });
+        ripples.push({ x, y, radius: 12, alpha: 0.65, color: '255, 183, 197', speed: 3.1 });
+      }
+
+      function drawPetalShape(p) {
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rotation);
+        ctx.globalAlpha = Math.max(0, p.alpha * p.life);
+        ctx.fillStyle = p.color;
+        if (p.kind === 'sparkle') {
+          ctx.beginPath();
+          ctx.arc(0, 0, p.size, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          ctx.beginPath();
+          ctx.moveTo(0, -p.size);
+          ctx.bezierCurveTo(p.size * 0.9, -p.size * 0.5, p.size * 0.8, p.size * 0.8, 0, p.size);
+          ctx.bezierCurveTo(-p.size * 0.8, p.size * 0.8, -p.size * 0.9, -p.size * 0.5, 0, -p.size);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      let frameTick = 0;
+      function tick() {
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        if (!particlesPaused && !prefersReducedMotion) {
+          frameTick++;
+          if (frameTick % 26 === 0 && particles.filter((p) => p.kind === 'ambient').length < 14) {
+            spawnAmbientPetal();
+          }
+
+          for (let i = trailPoints.length - 1; i >= 0; i--) {
+            const tp = trailPoints[i];
+            tp.life -= 0.055;
+            if (tp.life <= 0) { trailPoints.splice(i, 1); continue; }
+            const r = 18 * tp.life;
+            const grad = ctx.createRadialGradient(tp.x, tp.y, 0, tp.x, tp.y, r);
+            grad.addColorStop(0, `rgba(255, 183, 197, ${0.42 * tp.life})`);
+            grad.addColorStop(0.6, `rgba(244, 143, 177, ${0.18 * tp.life})`);
+            grad.addColorStop(1, 'rgba(255, 183, 197, 0)');
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(tp.x, tp.y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const p = particles[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            p.rotation += p.vRot;
+            if (p.kind === 'ambient') {
+              p.x += Math.sin(frameTick * 0.02 + i) * 0.25;
+              if (p.y > window.innerHeight + 20) { particles.splice(i, 1); continue; }
+            } else {
+              p.vy += 0.03;
+              p.life -= p.decay;
+              if (p.life <= 0) { particles.splice(i, 1); continue; }
+            }
+            drawPetalShape(p);
+          }
+
+          for (let i = ripples.length - 1; i >= 0; i--) {
+            const r = ripples[i];
+            r.radius += r.speed;
+            r.alpha -= 0.024;
+            if (r.alpha <= 0) { ripples.splice(i, 1); continue; }
+            ctx.save();
+            ctx.beginPath();
+            ctx.arc(r.x, r.y, r.radius, 0, Math.PI * 2);
+            ctx.strokeStyle = `rgba(${r.color}, ${r.alpha})`;
+            ctx.lineWidth = 2.2;
+            ctx.stroke();
+            ctx.restore();
+          }
+        }
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+
+      let lastMoveTime = 0;
+      function handleCursorMove(x, y) {
+        if (particlesPaused || prefersReducedMotion) return;
+        addTrailPoint(x, y);
+        const now = performance.now();
+        if (now - lastMoveTime < 35) return;
+        lastMoveTime = now;
+        spawnTrailPetal(x, y, Math.random() > 0.5 ? 2 : 1);
+      }
+
+      window.addEventListener('pointermove', (e) => {
+        if (e.pointerType === 'touch') return;
+        handleCursorMove(e.clientX, e.clientY);
+      }, { passive: true });
+
+      window.addEventListener('pointerdown', (e) => {
+        if (particlesPaused || prefersReducedMotion || e.pointerType === 'touch') return;
+        spawnRipple(e.clientX, e.clientY);
+        spawnTrailPetal(e.clientX, e.clientY, 4);
+      }, { passive: true });
+
+      window.addEventListener('touchstart', (e) => {
+        if (particlesPaused || prefersReducedMotion) return;
+        const t = e.touches[0];
+        if (t) {
+          addTrailPoint(t.clientX, t.clientY);
+          spawnRipple(t.clientX, t.clientY);
+          spawnTrailPetal(t.clientX, t.clientY, 5);
+        }
+      }, { passive: true });
+
+      let lastTouchMove = 0;
+      window.addEventListener('touchmove', (e) => {
+        if (particlesPaused || prefersReducedMotion) return;
+        const t = e.touches[0];
+        if (!t) return;
+        addTrailPoint(t.clientX, t.clientY);
+        const now = performance.now();
+        if (now - lastTouchMove < 45) return;
+        lastTouchMove = now;
+        spawnTrailPetal(t.clientX, t.clientY, 2);
+      }, { passive: true });
+
+      const toggleBtn = document.getElementById('petal-toggle-btn');
+      const toggleLabel = document.getElementById('petal-toggle-label');
+      function syncToggleUI() {
+        toggleBtn.setAttribute('aria-pressed', String(particlesPaused));
+        toggleLabel.textContent = particlesPaused ? 'Petals Paused' : 'Petals On';
+      }
+      syncToggleUI();
+      toggleBtn.addEventListener('click', () => {
+        particlesPaused = !particlesPaused;
+        if (particlesPaused) { particles = []; ripples = []; trailPoints = []; }
+        syncToggleUI();
+      });
+
+      const menuBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-blossom-menu');
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', isOpen);
+        menuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      const waveOverlay = document.getElementById('sakura-wave-overlay');
+      const modal = document.getElementById('sakura-modal');
+      const modalTitle = document.getElementById('sakura-modal-title');
+      const modalMeta = document.getElementById('sakura-modal-meta');
+      const modalDesc = document.getElementById('sakura-modal-desc');
+      const modalMediaWrap = document.getElementById('sakura-modal-media-wrap');
+      const modalImg = document.getElementById('sakura-modal-img');
+      const modalCta = document.getElementById('sakura-modal-cta');
+      const modalCtaLabel = document.getElementById('sakura-modal-cta-label');
+      const modalClose = document.getElementById('sakura-modal-close');
+      const modalCancel = document.getElementById('sakura-modal-cancel');
+
+      function runPetalSequence(clientX, clientY, callback) {
+        if (prefersReducedMotion) { callback(); return; }
+        const cx = clientX || window.innerWidth / 2;
+        const cy = clientY || window.innerHeight / 2;
+        if (!particlesPaused) spawnBurst(cx, cy);
+        waveOverlay.classList.remove('hidden');
+        waveOverlay.classList.add('flex', 'bloom-wave-active');
+        setTimeout(() => {
+          waveOverlay.classList.add('hidden');
+          waveOverlay.classList.remove('flex', 'bloom-wave-active');
+          callback();
+        }, 580);
+      }
+
+      document.querySelectorAll('[data-petal-link]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const href = link.getAttribute('data-petal-link');
+          runPetalSequence(e.clientX, e.clientY, () => {
+            window.location.href = href;
+          });
+        });
+      });
+
+      document.querySelectorAll('[data-petal-action]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          const platform = btn.getAttribute('data-social-platform');
+          const handle = btn.getAttribute('data-social-handle');
+          const url = btn.getAttribute('data-social-url');
+          runPetalSequence(e.clientX, e.clientY, () => {
+            modalTitle.textContent = platform;
+            modalMeta.textContent = handle;
+            modalDesc.textContent = `You are heading over to ${handle} on ${platform} for daily sakura reels, behind-the-scenes stories, and community updates.`;
+            modalMediaWrap.classList.add('hidden');
+            modalCta.href = url;
+            modalCtaLabel.textContent = `Visit ${platform}`;
+            modal.showModal();
+          });
+        });
+      });
+
+      document.querySelectorAll('.content-card').forEach((card) => {
+        function openCard(e) {
+          const rect = card.getBoundingClientRect();
+          const cx = e.clientX || rect.left + rect.width / 2;
+          const cy = e.clientY || rect.top + rect.height / 2;
+          runPetalSequence(cx, cy, () => {
+            modalTitle.textContent = card.getAttribute('data-video-title');
+            modalMeta.textContent = `${card.getAttribute('data-video-platform')} · ${card.getAttribute('data-video-views')}`;
+            modalDesc.textContent = card.getAttribute('data-video-summary');
+            modalImg.src = card.getAttribute('data-video-image');
+            modalImg.alt = card.getAttribute('data-video-title');
+            modalMediaWrap.classList.remove('hidden');
+            modalCta.href = 'https://instagram.com';
+            modalCtaLabel.textContent = 'Watch Full Story';
+            modal.showModal();
+          });
+        }
+        card.addEventListener('click', openCard);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCard(e); }
+        });
+      });
+
+      [modalClose, modalCancel].forEach((btn) => btn.addEventListener('click', () => modal.close()));
+      modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+    })();
+  </script>
+
+
+</body></html>
